@@ -35,9 +35,9 @@ mechanistic readouts.
   views of the same tumour-stromal interface.
 
 - **Scales to multicentre WSI cohorts**  
-  The manuscript applies SpatialNI to 1,549 patients from four institutional CRC
-  cohorts and TCGA, enabling cross-cohort evaluation of spatial tissue
-  architecture, progression, prognosis and molecular microenvironmental states.
+  SpatialNI was evaluated in 1,763 patients across six colorectal cancer cohorts,
+  enabling cross-cohort evaluation of spatial tissue architecture and its associations
+  with pathological stage, prognosis and molecular microenvironmental features.
 
 - **Reveals a progression model of interface expansion**  
   SpatialNI identifies a reproducible transition from tumour self-neighbourhoods
